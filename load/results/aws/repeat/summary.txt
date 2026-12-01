@@ -1,0 +1,24 @@
+rps15_1 901 failed 0 dropped 0 {'p50': 21.49, 'p95': 21.68, 'p99': 22.4, 'max': 23.35, 'cpu': 21.35, 'thr': 0.0}
+rps20_1 1201 failed 0 dropped 0 {'p50': 21.38, 'p95': 21.6, 'p99': 22.09, 'max': 22.4, 'cpu': 21.2, 'thr': 0.0}
+rps15_2 901 failed 0 dropped 0 {'p50': 21.5, 'p95': 21.71, 'p99': 22.21, 'max': 22.67, 'cpu': 21.35, 'thr': 0.0}
+rps20_2 1201 failed 0 dropped 0 {'p50': 21.39, 'p95': 21.58, 'p99': 21.86, 'max': 22.57, 'cpu': 21.21, 'thr': 0.0}
+rps15_3 901 failed 0 dropped 0 {'p50': 21.46, 'p95': 21.69, 'p99': 22.15, 'max': 22.32, 'cpu': 21.31, 'thr': 0.0}
+rps20_3 1201 failed 0 dropped 0 {'p50': 21.36, 'p95': 21.58, 'p99': 22.14, 'max': 22.43, 'cpu': 21.18, 'thr': 0.0}
+rps15_4 901 failed 0 dropped 0 {'p50': 21.44, 'p95': 21.64, 'p99': 22.43, 'max': 23.21, 'cpu': 21.29, 'thr': 0.0}
+rps20_4 1201 failed 0 dropped 0 {'p50': 21.34, 'p95': 21.52, 'p99': 21.61, 'max': 21.97, 'cpu': 21.16, 'thr': 0.0}
+rps15_5 901 failed 0 dropped 0 {'p50': 21.45, 'p95': 21.69, 'p99': 22.41, 'max': 22.66, 'cpu': 21.3, 'thr': 0.0}
+rps20_5 1201 failed 0 dropped 0 {'p50': 21.34, 'p95': 21.56, 'p99': 22.09, 'max': 22.45, 'cpu': 21.16, 'thr': 0.0}
+rps15 5
+  p50  median 21.46 range 21.44-21.50 CV 0.1%
+  p95  median 21.69 range 21.64-21.71 CV 0.1%
+  p99  median 22.40 range 22.15-22.43 CV 0.6%
+  max  median 22.67 range 22.32-23.35 CV 1.9%
+  cpu  median 21.31 range 21.29-21.35 CV 0.1%
+  thr  median 0.00 range 0.00-0.00 CV 0.0%
+rps20 5
+  p50  median 21.36 range 21.34-21.39 CV 0.1%
+  p95  median 21.58 range 21.52-21.60 CV 0.1%
+  p99  median 22.09 range 21.61-22.14 CV 1.0%
+  max  median 22.43 range 21.97-22.57 CV 1.0%
+  cpu  median 21.18 range 21.16-21.21 CV 0.1%
+  thr  median 0.00 range 0.00-0.00 CV 0.0%

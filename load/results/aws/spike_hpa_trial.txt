@@ -1,0 +1,65 @@
+
+
+  █ THRESHOLDS 
+
+    dropped_iterations
+    ✓ 'count<1' count=0
+
+    http_req_duration
+    ✗ 'p(99)<200' p(99)=2.47s
+
+    http_req_failed
+    ✗ 'rate<0.01' rate=9.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 18724  27.946199/s
+    checks_succeeded...: 90.99% 17037 out of 18724
+    checks_failed......: 9.00%  1687 out of 18724
+
+    ✗ status 200
+      ↳  90% — ✓ 17037 / ✗ 1687
+
+    HTTP
+    http_req_duration..............: avg=622.18ms min=21.01ms med=21.96ms p(90)=2.37s p(95)=2.42s p(99)=2.47s max=2.62s
+      { expected_response:true }...: avg=447.77ms min=21.01ms med=21.89ms p(90)=2.26s p(95)=2.37s p(99)=2.46s max=2.59s
+    http_req_failed................: 9.00%  1687 out of 18724
+    http_reqs......................: 18724  27.946199/s
+
+    EXECUTION
+    dropped_iterations.............: 0      0/s
+    iteration_duration.............: avg=622.91ms min=21.61ms med=22.82ms p(90)=2.37s p(95)=2.42s p(99)=2.48s max=2.62s
+    iterations.....................: 18724  27.946199/s
+    vus............................: 0      min=0             max=188
+    vus_max........................: 800    min=800           max=800
+
+    NETWORK
+    data_received..................: 3.7 MB 5.5 kB/s
+    data_sent......................: 2.0 MB 3.0 kB/s
+
+
+
+
+--- per-phase breakdown (by request start time) ---
+warmup                 n=1189 ok=1189 slo=1189 (100.0%) status={'200': 1189} p50=21.6 p95=21.8 p99=21.9 max=23
+spike                  n=13748 ok=12061 slo=8449 (61.5%) status={'200': 12061, '503': 1687} p50=29.8 p95=2437.4 p99=2488.3 max=2623
+cooldown all           n=3591 ok=3591 slo=3591 (100.0%) status={'200': 3591} p50=21.8 p95=22.2 p99=22.4 max=24
+total                  n=18724 ok=17037 slo=13425 (71.7%) status={'200': 17037, '503': 1687} p50=22.0 p95=2422.9 p99=2479.9 max=2623
+SLO violations 5299 of 18724 [(120.8, 243.047163, '200'), (121.4, 581.551163, '200'), (121.4, 588.28747, '200')] [(300.8, 209.283247, '200'), (300.8, 223.756274, '200')]
+new connections 18724 of 18724
+steady spike 130-300: n 12705 rps 74.7 p50 29.4 p95 2429.3 p99 2486.0 max 2622.5 within200 62.99%
+--- replica timeline (seconds since start) ---
+t0 1796052917.978269
+t=34 desired=1 current=1 ready=1 cpu=0
+t=144 desired=2 current=2 ready=1 cpu=157
+t=146 desired=2 current=2 ready=2 cpu=157
+t=159 desired=3 current=3 ready=2 cpu=200
+t=161 desired=3 current=3 ready=3 cpu=200
+t=190 desired=5 current=5 ready=3 cpu=200
+t=192 desired=5 current=5 ready=5 cpu=200
+t=204 desired=8 current=8 ready=5 cpu=200
+t=206 desired=8 current=8 ready=8 cpu=200
+t=624 desired=3 current=3 ready=3 cpu=12
+t=639 desired=2 current=2 ready=2 cpu=13
+ready pod-seconds in 120-310: 1052, mean 5.54

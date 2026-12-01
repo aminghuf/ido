@@ -1,0 +1,179 @@
+NAME                            READY   STATUS    RESTARTS   AGE     IP            NODE           NOMINATED NODE   READINESS GATES
+pod/demo-app-568948bf48-cn576   1/1     Running   0          3m46s   10.244.1.16   kind-worker    <none>           <none>
+pod/demo-app-568948bf48-txxhg   1/1     Running   0          79m     10.244.2.3    kind-worker2   <none>           <none>
+LAST SEEN   TYPE      REASON              OBJECT                             MESSAGE
+52m         Normal    Killing             pod/demo-app-568948bf48-5czxn      Stopping container demo-app
+52m         Normal    SuccessfulDelete    replicaset/demo-app-568948bf48     Deleted pod: demo-app-568948bf48-5czxn
+52m         Normal    SuccessfulDelete    replicaset/demo-app-568948bf48     Deleted pod: demo-app-568948bf48-wdnm6
+52m         Normal    SuccessfulDelete    replicaset/demo-app-568948bf48     Deleted pod: demo-app-568948bf48-k5qgw
+52m         Normal    Killing             pod/demo-app-568948bf48-wdnm6      Stopping container demo-app
+52m         Normal    Killing             pod/demo-app-568948bf48-k5qgw      Stopping container demo-app
+52m         Normal    ScalingReplicaSet   deployment/demo-app                Scaled down replica set demo-app-568948bf48 from 4 to 1
+51m         Normal    Created             pod/demo-app-568948bf48-ptkff      Container created
+51m         Normal    Created             pod/demo-app-568948bf48-4cbgg      Container created
+51m         Normal    Started             pod/demo-app-568948bf48-4cbgg      Container started
+51m         Normal    SuccessfulCreate    replicaset/demo-app-568948bf48     Created pod: demo-app-568948bf48-6x8lt
+51m         Normal    SuccessfulCreate    replicaset/demo-app-568948bf48     Created pod: demo-app-568948bf48-lsxzm
+51m         Normal    Pulled              pod/demo-app-568948bf48-4cbgg      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+51m         Normal    SuccessfulCreate    replicaset/demo-app-568948bf48     Created pod: demo-app-568948bf48-ptkff
+51m         Normal    SuccessfulCreate    replicaset/demo-app-568948bf48     Created pod: demo-app-568948bf48-czbkt
+51m         Normal    SuccessfulCreate    replicaset/demo-app-568948bf48     Created pod: demo-app-568948bf48-kl92k
+51m         Normal    SuccessfulCreate    replicaset/demo-app-568948bf48     Created pod: demo-app-568948bf48-4cbgg
+51m         Normal    Started             pod/demo-app-568948bf48-qqtq7      Container started
+51m         Normal    Created             pod/demo-app-568948bf48-qqtq7      Container created
+51m         Normal    Scheduled           pod/demo-app-568948bf48-6x8lt      Successfully assigned ido/demo-app-568948bf48-6x8lt to kind-worker
+51m         Normal    Pulled              pod/demo-app-568948bf48-6x8lt      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+51m         Normal    Created             pod/demo-app-568948bf48-6x8lt      Container created
+51m         Normal    Started             pod/demo-app-568948bf48-6x8lt      Container started
+51m         Normal    Pulled              pod/demo-app-568948bf48-qqtq7      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+51m         Normal    Scheduled           pod/demo-app-568948bf48-qqtq7      Successfully assigned ido/demo-app-568948bf48-qqtq7 to kind-worker2
+51m         Normal    Started             pod/demo-app-568948bf48-ptkff      Container started
+51m         Normal    SuccessfulCreate    replicaset/demo-app-568948bf48     Created pod: demo-app-568948bf48-qqtq7
+51m         Normal    Pulled              pod/demo-app-568948bf48-ptkff      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+51m         Normal    Scheduled           pod/demo-app-568948bf48-ptkff      Successfully assigned ido/demo-app-568948bf48-ptkff to kind-worker2
+51m         Normal    Started             pod/demo-app-568948bf48-lsxzm      Container started
+51m         Normal    Scheduled           pod/demo-app-568948bf48-czbkt      Successfully assigned ido/demo-app-568948bf48-czbkt to kind-worker
+51m         Normal    Pulled              pod/demo-app-568948bf48-czbkt      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+51m         Normal    Created             pod/demo-app-568948bf48-czbkt      Container created
+51m         Normal    Started             pod/demo-app-568948bf48-czbkt      Container started
+51m         Normal    Created             pod/demo-app-568948bf48-lsxzm      Container created
+51m         Normal    Pulled              pod/demo-app-568948bf48-lsxzm      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+51m         Normal    Scheduled           pod/demo-app-568948bf48-lsxzm      Successfully assigned ido/demo-app-568948bf48-lsxzm to kind-worker
+51m         Normal    ScalingReplicaSet   deployment/demo-app                Scaled up replica set demo-app-568948bf48 from 1 to 8
+51m         Normal    Scheduled           pod/demo-app-568948bf48-4cbgg      Successfully assigned ido/demo-app-568948bf48-4cbgg to kind-worker
+51m         Normal    Scheduled           pod/demo-app-568948bf48-kl92k      Successfully assigned ido/demo-app-568948bf48-kl92k to kind-worker2
+51m         Normal    Started             pod/demo-app-568948bf48-kl92k      Container started
+51m         Normal    Created             pod/demo-app-568948bf48-kl92k      Container created
+51m         Normal    Pulled              pod/demo-app-568948bf48-kl92k      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+51m         Warning   Unhealthy           pod/demo-app-568948bf48-ptkff      Readiness probe failed: Get "http://10.244.2.6:8080/readyz": dial tcp 10.244.2.6:8080: connect: connection refused
+51m         Warning   Unhealthy           pod/demo-app-568948bf48-lsxzm      Readiness probe failed: Get "http://10.244.1.6:8080/readyz": dial tcp 10.244.1.6:8080: connect: connection refused
+51m         Warning   Unhealthy           pod/demo-app-568948bf48-4cbgg      Readiness probe failed: Get "http://10.244.1.8:8080/readyz": dial tcp 10.244.1.8:8080: connect: connection refused
+51m         Warning   Unhealthy           pod/demo-app-568948bf48-kl92k      Readiness probe failed: Get "http://10.244.2.7:8080/readyz": dial tcp 10.244.2.7:8080: connect: connection refused
+51m         Warning   Unhealthy           pod/demo-app-568948bf48-czbkt      Readiness probe failed: Get "http://10.244.1.7:8080/readyz": dial tcp 10.244.1.7:8080: connect: connection refused
+51m         Warning   Unhealthy           pod/demo-app-568948bf48-6x8lt      Readiness probe failed: Get "http://10.244.1.5:8080/readyz": dial tcp 10.244.1.5:8080: connect: connection refused
+51m         Warning   Unhealthy           pod/demo-app-568948bf48-qqtq7      Readiness probe failed: Get "http://10.244.2.5:8080/readyz": dial tcp 10.244.2.5:8080: connect: connection refused
+39m         Normal    Killing             pod/demo-app-568948bf48-qqtq7      Stopping container demo-app
+39m         Normal    Killing             pod/demo-app-568948bf48-6x8lt      Stopping container demo-app
+39m         Normal    Killing             pod/demo-app-568948bf48-ptkff      Stopping container demo-app
+39m         Normal    SuccessfulDelete    replicaset/demo-app-568948bf48     Deleted pod: demo-app-568948bf48-kl92k
+39m         Normal    SuccessfulDelete    replicaset/demo-app-568948bf48     Deleted pod: demo-app-568948bf48-ptkff
+39m         Normal    SuccessfulDelete    replicaset/demo-app-568948bf48     Deleted pod: demo-app-568948bf48-czbkt
+39m         Normal    SuccessfulDelete    replicaset/demo-app-568948bf48     Deleted pod: demo-app-568948bf48-6x8lt
+39m         Normal    SuccessfulDelete    replicaset/demo-app-568948bf48     Deleted pod: demo-app-568948bf48-qqtq7
+39m         Normal    Killing             pod/demo-app-568948bf48-lsxzm      Stopping container demo-app
+39m         Normal    SuccessfulDelete    replicaset/demo-app-568948bf48     Deleted pod: demo-app-568948bf48-4cbgg
+39m         Normal    SuccessfulDelete    replicaset/demo-app-568948bf48     Deleted pod: demo-app-568948bf48-lsxzm
+39m         Normal    Killing             pod/demo-app-568948bf48-czbkt      Stopping container demo-app
+39m         Normal    ScalingReplicaSet   deployment/demo-app                Scaled down replica set demo-app-568948bf48 from 8 to 1
+39m         Normal    Killing             pod/demo-app-568948bf48-kl92k      Stopping container demo-app
+39m         Normal    Killing             pod/demo-app-568948bf48-4cbgg      Stopping container demo-app
+35m         Normal    SuccessfulCreate    replicaset/demo-app-568948bf48     Created pod: demo-app-568948bf48-6s5qb
+35m         Normal    Created             pod/demo-app-568948bf48-s92qp      Container created
+35m         Normal    SuccessfulCreate    replicaset/demo-app-568948bf48     Created pod: demo-app-568948bf48-rrtqr
+35m         Normal    Scheduled           pod/demo-app-568948bf48-6s5qb      Successfully assigned ido/demo-app-568948bf48-6s5qb to kind-worker
+35m         Normal    Pulled              pod/demo-app-568948bf48-6s5qb      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+35m         Normal    Created             pod/demo-app-568948bf48-6s5qb      Container created
+35m         Normal    Started             pod/demo-app-568948bf48-6s5qb      Container started
+35m         Normal    SuccessfulCreate    replicaset/demo-app-568948bf48     Created pod: demo-app-568948bf48-hzbnr
+35m         Warning   Unhealthy           pod/demo-app-568948bf48-s92qp      Readiness probe failed: Get "http://10.244.2.8:8080/readyz": dial tcp 10.244.2.8:8080: connect: connection refused
+35m         Normal    Started             pod/demo-app-568948bf48-s92qp      Container started
+35m         Normal    Pulled              pod/demo-app-568948bf48-s92qp      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+35m         Normal    Scheduled           pod/demo-app-568948bf48-s92qp      Successfully assigned ido/demo-app-568948bf48-s92qp to kind-worker2
+35m         Normal    SuccessfulCreate    replicaset/demo-app-568948bf48     Created pod: demo-app-568948bf48-hsdqz
+35m         Warning   Unhealthy           pod/demo-app-568948bf48-rrtqr      Readiness probe failed: Get "http://10.244.1.9:8080/readyz": dial tcp 10.244.1.9:8080: connect: connection refused
+35m         Normal    Started             pod/demo-app-568948bf48-rrtqr      Container started
+35m         Normal    Created             pod/demo-app-568948bf48-rrtqr      Container created
+35m         Normal    Pulled              pod/demo-app-568948bf48-rrtqr      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+35m         Normal    ScalingReplicaSet   deployment/demo-app                Scaled up replica set demo-app-568948bf48 from 1 to 6
+35m         Normal    Scheduled           pod/demo-app-568948bf48-rrtqr      Successfully assigned ido/demo-app-568948bf48-rrtqr to kind-worker
+35m         Warning   Unhealthy           pod/demo-app-568948bf48-hzbnr      Readiness probe failed: Get "http://10.244.2.9:8080/readyz": dial tcp 10.244.2.9:8080: connect: connection refused
+35m         Normal    Scheduled           pod/demo-app-568948bf48-hsdqz      Successfully assigned ido/demo-app-568948bf48-hsdqz to kind-worker
+35m         Normal    Started             pod/demo-app-568948bf48-hzbnr      Container started
+35m         Normal    Created             pod/demo-app-568948bf48-hzbnr      Container created
+35m         Normal    Pulled              pod/demo-app-568948bf48-hzbnr      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+35m         Normal    Scheduled           pod/demo-app-568948bf48-hzbnr      Successfully assigned ido/demo-app-568948bf48-hzbnr to kind-worker2
+35m         Normal    Pulled              pod/demo-app-568948bf48-hsdqz      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+35m         Warning   Unhealthy           pod/demo-app-568948bf48-6s5qb      Readiness probe failed: Get "http://10.244.1.11:8080/readyz": dial tcp 10.244.1.11:8080: connect: connection refused
+35m         Normal    Created             pod/demo-app-568948bf48-hsdqz      Container created
+35m         Normal    Started             pod/demo-app-568948bf48-hsdqz      Container started
+35m         Warning   Unhealthy           pod/demo-app-568948bf48-hsdqz      Readiness probe failed: Get "http://10.244.1.10:8080/readyz": dial tcp 10.244.1.10:8080: connect: connection refused
+35m         Normal    SuccessfulCreate    replicaset/demo-app-568948bf48     Created pod: demo-app-568948bf48-s92qp
+23m         Normal    SuccessfulDelete    replicaset/demo-app-568948bf48     Deleted pod: demo-app-568948bf48-6s5qb
+23m         Normal    SuccessfulDelete    replicaset/demo-app-568948bf48     Deleted pod: demo-app-568948bf48-s92qp
+23m         Normal    SuccessfulDelete    replicaset/demo-app-568948bf48     Deleted pod: demo-app-568948bf48-hzbnr
+23m         Normal    Killing             pod/demo-app-568948bf48-6s5qb      Stopping container demo-app
+23m         Normal    ScalingReplicaSet   deployment/demo-app                Scaled down replica set demo-app-568948bf48 from 6 to 1
+23m         Normal    Killing             pod/demo-app-568948bf48-hsdqz      Stopping container demo-app
+23m         Normal    SuccessfulDelete    replicaset/demo-app-568948bf48     Deleted pod: demo-app-568948bf48-hsdqz
+23m         Normal    Killing             pod/demo-app-568948bf48-hzbnr      Stopping container demo-app
+23m         Normal    Killing             pod/demo-app-568948bf48-s92qp      Stopping container demo-app
+23m         Normal    SuccessfulDelete    replicaset/demo-app-568948bf48     Deleted pod: demo-app-568948bf48-rrtqr
+23m         Normal    Killing             pod/demo-app-568948bf48-rrtqr      Stopping container demo-app
+18m         Normal    Scheduled           pod/demo-app-568948bf48-2fs4k      Successfully assigned ido/demo-app-568948bf48-2fs4k to kind-worker
+18m         Normal    SuccessfulRescale   horizontalpodautoscaler/demo-app   New size: 2; reason: cpu resource utilization (percentage of request) above target
+18m         Normal    SuccessfulCreate    replicaset/demo-app-568948bf48     Created pod: demo-app-568948bf48-2fs4k
+18m         Normal    Created             pod/demo-app-568948bf48-2fs4k      Container created
+18m         Normal    Started             pod/demo-app-568948bf48-2fs4k      Container started
+18m         Normal    Pulled              pod/demo-app-568948bf48-2fs4k      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+18m         Normal    SuccessfulCreate    replicaset/demo-app-568948bf48     Created pod: demo-app-568948bf48-kpnsj
+18m         Normal    ScalingReplicaSet   deployment/demo-app                Scaled up replica set demo-app-568948bf48 from 2 to 3
+18m         Normal    SuccessfulRescale   horizontalpodautoscaler/demo-app   New size: 3; reason: cpu resource utilization (percentage of request) above target
+18m         Normal    Scheduled           pod/demo-app-568948bf48-kpnsj      Successfully assigned ido/demo-app-568948bf48-kpnsj to kind-worker
+18m         Normal    Created             pod/demo-app-568948bf48-kpnsj      Container created
+18m         Normal    Pulled              pod/demo-app-568948bf48-kpnsj      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+18m         Normal    Started             pod/demo-app-568948bf48-kpnsj      Container started
+17m         Normal    SuccessfulCreate    replicaset/demo-app-568948bf48     Created pod: demo-app-568948bf48-j9jfz
+17m         Normal    Scheduled           pod/demo-app-568948bf48-hchrp      Successfully assigned ido/demo-app-568948bf48-hchrp to kind-worker2
+17m         Normal    ScalingReplicaSet   deployment/demo-app                Scaled up replica set demo-app-568948bf48 from 3 to 5
+17m         Normal    SuccessfulCreate    replicaset/demo-app-568948bf48     Created pod: demo-app-568948bf48-hchrp
+17m         Normal    Scheduled           pod/demo-app-568948bf48-j9jfz      Successfully assigned ido/demo-app-568948bf48-j9jfz to kind-worker2
+17m         Normal    SuccessfulRescale   horizontalpodautoscaler/demo-app   New size: 5; reason: cpu resource utilization (percentage of request) above target
+17m         Normal    Pulled              pod/demo-app-568948bf48-hchrp      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+17m         Normal    Created             pod/demo-app-568948bf48-hchrp      Container created
+17m         Normal    Started             pod/demo-app-568948bf48-hchrp      Container started
+17m         Normal    Pulled              pod/demo-app-568948bf48-j9jfz      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+17m         Normal    Created             pod/demo-app-568948bf48-j9jfz      Container created
+17m         Normal    Started             pod/demo-app-568948bf48-j9jfz      Container started
+17m         Normal    Scheduled           pod/demo-app-568948bf48-tj7v7      Successfully assigned ido/demo-app-568948bf48-tj7v7 to kind-worker
+17m         Normal    ScalingReplicaSet   deployment/demo-app                Scaled up replica set demo-app-568948bf48 from 5 to 8
+17m         Normal    Scheduled           pod/demo-app-568948bf48-g6nhk      Successfully assigned ido/demo-app-568948bf48-g6nhk to kind-worker2
+17m         Normal    SuccessfulRescale   horizontalpodautoscaler/demo-app   New size: 8; reason: cpu resource utilization (percentage of request) above target
+17m         Normal    Scheduled           pod/demo-app-568948bf48-pq9bn      Successfully assigned ido/demo-app-568948bf48-pq9bn to kind-worker
+17m         Normal    Pulled              pod/demo-app-568948bf48-pq9bn      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+17m         Normal    Created             pod/demo-app-568948bf48-pq9bn      Container created
+17m         Normal    Started             pod/demo-app-568948bf48-pq9bn      Container started
+17m         Warning   Unhealthy           pod/demo-app-568948bf48-pq9bn      Readiness probe failed: Get "http://10.244.1.14:8080/readyz": dial tcp 10.244.1.14:8080: connect: connection refused
+17m         Normal    Pulled              pod/demo-app-568948bf48-g6nhk      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+17m         Normal    Created             pod/demo-app-568948bf48-g6nhk      Container created
+17m         Normal    Pulled              pod/demo-app-568948bf48-tj7v7      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+17m         Normal    Created             pod/demo-app-568948bf48-tj7v7      Container created
+17m         Normal    Started             pod/demo-app-568948bf48-tj7v7      Container started
+17m         Normal    Started             pod/demo-app-568948bf48-g6nhk      Container started
+17m         Warning   Unhealthy           pod/demo-app-568948bf48-g6nhk      Readiness probe failed: Get "http://10.244.2.12:8080/readyz": dial tcp 10.244.2.12:8080: connect: connection refused
+17m         Warning   Unhealthy           pod/demo-app-568948bf48-tj7v7      Readiness probe failed: Get "http://10.244.1.15:8080/readyz": dial tcp 10.244.1.15:8080: connect: connection refused
+10m         Normal    Killing             pod/demo-app-568948bf48-kpnsj      Stopping container demo-app
+10m         Normal    Killing             pod/demo-app-568948bf48-j9jfz      Stopping container demo-app
+10m         Normal    ScalingReplicaSet   deployment/demo-app                Scaled down replica set demo-app-568948bf48 from 8 to 3
+10m         Normal    Killing             pod/demo-app-568948bf48-hchrp      Stopping container demo-app
+10m         Normal    SuccessfulDelete    replicaset/demo-app-568948bf48     Deleted pod: demo-app-568948bf48-g6nhk
+10m         Normal    SuccessfulRescale   horizontalpodautoscaler/demo-app   New size: 3; reason: All metrics below target
+10m         Normal    Killing             pod/demo-app-568948bf48-pq9bn      Stopping container demo-app
+10m         Normal    Killing             pod/demo-app-568948bf48-g6nhk      Stopping container demo-app
+10m         Warning   Unhealthy           pod/demo-app-568948bf48-j9jfz      Readiness probe failed: Get "http://10.244.2.10:8080/readyz": dial tcp 10.244.2.10:8080: connect: connection refused
+10m         Warning   Unhealthy           pod/demo-app-568948bf48-hchrp      Readiness probe failed: Get "http://10.244.2.11:8080/readyz": dial tcp 10.244.2.11:8080: connect: connection refused
+10m         Warning   Unhealthy           pod/demo-app-568948bf48-kpnsj      Readiness probe failed: Get "http://10.244.1.13:8080/readyz": dial tcp 10.244.1.13:8080: connect: connection refused
+10m         Normal    Killing             pod/demo-app-568948bf48-2fs4k      Stopping container demo-app
+10m         Normal    ScalingReplicaSet   deployment/demo-app                Scaled down replica set demo-app-568948bf48 from 3 to 2
+10m         Normal    SuccessfulRescale   horizontalpodautoscaler/demo-app   New size: 2; reason: All metrics below target
+10m         Warning   Unhealthy           pod/demo-app-568948bf48-2fs4k      Readiness probe failed: Get "http://10.244.1.12:8080/readyz": dial tcp 10.244.1.12:8080: connect: connection refused
+4m37s       Normal    Killing             pod/demo-app-568948bf48-tj7v7      Stopping container demo-app
+4m37s       Normal    SuccessfulDelete    replicaset/demo-app-568948bf48     Deleted pod: demo-app-568948bf48-tj7v7
+4m37s       Normal    SuccessfulRescale   horizontalpodautoscaler/demo-app   New size: 1; reason: All metrics below target
+4m37s       Normal    ScalingReplicaSet   deployment/demo-app                Scaled down replica set demo-app-568948bf48 from 2 to 1
+3m46s       Normal    Scheduled           pod/demo-app-568948bf48-cn576      Successfully assigned ido/demo-app-568948bf48-cn576 to kind-worker
+3m46s       Normal    Pulled              pod/demo-app-568948bf48-cn576      Container image "demo-app:dev" already present on machine and can be accessed by the pod
+3m46s       Normal    ScalingReplicaSet   deployment/demo-app                Scaled up replica set demo-app-568948bf48 from 1 to 2
+3m46s       Normal    SuccessfulCreate    replicaset/demo-app-568948bf48     Created pod: demo-app-568948bf48-cn576
+3m46s       Normal    Created             pod/demo-app-568948bf48-cn576      Container created
+3m46s       Normal    Started             pod/demo-app-568948bf48-cn576      Container started
+3m45s       Warning   Unhealthy           pod/demo-app-568948bf48-cn576      Readiness probe failed: Get "http://10.244.1.16:8080/readyz": dial tcp 10.244.1.16:8080: connect: connection refused

@@ -1,0 +1,19 @@
+# Scales on arriving requests: every /work request counts, including 503s, so overload stays visible.
+# Target 10 rps per pod -> 8 pods at 75 rps, the same size the HPA target (80% CPU) is meant to reach.
+# Same limits as hpa.yaml; no "behavior", so scale-down keeps the Kubernetes default (5 min).
+apiVersion: keda.sh/v1alpha1
+kind: ScaledObject
+metadata:
+  name: demo-app
+  namespace: ido
+spec:
+  scaleTargetRef: {name: demo-app}
+  minReplicaCount: 1
+  maxReplicaCount: 10
+  triggers:
+    - type: prometheus
+      metricType: AverageValue
+      metadata:
+        serverAddress: http://prometheus-stack-kube-prom-prometheus.monitoring.svc:9090
+        query: sum(rate(http_request_duration_seconds_count{namespace="ido",path="/work"}[15s]))
+        threshold: "10"

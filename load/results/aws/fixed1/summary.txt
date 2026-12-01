@@ -1,0 +1,37 @@
+run            fail% spike       fail% all      SLO% spike        SLO% all    P99 ms spike  P99 ms 200-300      SLO back s   first scale s       8 ready s       peak pods           pod-s     down to 1 s
+01_fixed6              0.0             0.0            99.5            99.6           168.4           170.0           140.0             nan             nan             6.0          4032.4             nan
+02_fixed8              0.0             0.0           100.0           100.0           106.8           106.6             0.0             nan             nan             8.0          5360.4             nan
+03_fixed8              0.0             0.0           100.0           100.0            98.5            96.4             0.0             nan             nan             8.0          5377.3             nan
+04_fixed6              0.0             0.0            99.6            99.7           162.7           162.7           100.0             nan             nan             6.0          4020.3             nan
+05_fixed6              0.0             0.0            99.6            99.7           170.9           174.0           140.0             nan             nan             6.0          4033.0             nan
+06_fixed8              0.0             0.0            99.9           100.0           105.3           108.9             0.0             nan             nan             8.0          5377.2             nan
+07_fixed8              0.0             0.0           100.0           100.0           113.8           109.2             0.0             nan             nan             8.0          5377.4             nan
+08_fixed6              0.0             0.0            99.7            99.8           157.5           165.3           170.0             nan             nan             6.0          4020.8             nan
+09_fixed6              0.0             0.0            99.6            99.6           164.6           158.3           140.0             nan             nan             6.0          4033.0             nan
+10_fixed8              0.0             0.0            99.9            99.9           114.6           119.5             0.0             nan             nan             8.0          5377.3             nan
+
+median [min-max]
+  fail% spike     fixed6 0.0 [0.0-0.0]   fixed8 0.0 [0.0-0.0]
+  fail% all       fixed6 0.0 [0.0-0.0]   fixed8 0.0 [0.0-0.0]
+  SLO% spike      fixed6 99.6 [99.5-99.7]   fixed8 100.0 [99.9-100.0]
+  SLO% all        fixed6 99.7 [99.6-99.8]   fixed8 100.0 [99.9-100.0]
+  P99 ms spike    fixed6 164.6 [157.5-170.9]   fixed8 106.8 [98.5-114.6]
+  P99 ms 200-300  fixed6 165.3 [158.3-174.0]   fixed8 108.9 [96.4-119.5]
+  SLO back s      fixed6 140.0 [100.0-170.0]   fixed8 0.0 [0.0-0.0]
+  first scale s   fixed6 nan [nan-nan]   fixed8 nan [nan-nan]
+  8 ready s       fixed6 nan [nan-nan]   fixed8 nan [nan-nan]
+  peak pods       fixed6 6.0 [6.0-6.0]   fixed8 8.0 [8.0-8.0]
+  pod-s           fixed6 4032.4 [4020.3-4033.0]   fixed8 5377.3 [5360.4-5377.4]
+  down to 1 s     fixed6 nan [nan-nan]   fixed8 nan [nan-nan]
+
+checks: requests, dropped, scaled during warmup?, warmup fail%, warmup P99, unusual statuses; desired pods over time (s after spike start)
+  01_fixed6  16299 0 no 0.0% 23ms {}  
+  02_fixed8  16299 0 no 0.0% 25ms {}  
+  03_fixed8  16299 0 no 0.0% 23ms {}  
+  04_fixed6  16299 0 no 0.0% 23ms {}  
+  05_fixed6  16299 0 no 0.0% 25ms {}  
+  06_fixed8  16299 0 no 0.0% 23ms {}  
+  07_fixed8  16299 0 no 0.0% 23ms {}  
+  08_fixed6  16299 0 no 0.0% 23ms {}  
+  09_fixed6  16299 0 no 0.0% 23ms {}  
+  10_fixed8  16299 0 no 0.0% 25ms {}  

@@ -1,0 +1,4 @@
+# kind kubelets use self-signed certificates, hence --kubelet-insecure-tls. Runs on the control plane, away from the app pods.
+args: [--kubelet-insecure-tls]
+nodeSelector: {node-role.kubernetes.io/control-plane: ""}
+tolerations: [{key: node-role.kubernetes.io/control-plane, operator: Exists, effect: NoSchedule}]

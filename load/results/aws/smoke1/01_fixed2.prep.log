@@ -1,0 +1,9 @@
+== 01_fixed2 prep Mon Nov 30 15:52:32 UTC 2026
+horizontalpodautoscaler.autoscaling "demo-app" deleted from ido namespace
+deployment.apps/demo-app scaled
+Waiting for deployment "demo-app" rollout to finish: 1 of 2 updated replicas are available...
+deployment "demo-app" successfully rolled out
+NAME                            READY   STATUS    RESTARTS   AGE   IP            NODE           NOMINATED NODE   READINESS GATES
+pod/demo-app-568948bf48-cn576   1/1     Running   0          3s    10.244.1.16   kind-worker    <none>           <none>
+pod/demo-app-568948bf48-txxhg   1/1     Running   0          76m   10.244.2.3    kind-worker2   <none>           <none>
+READY 2/2

@@ -1,0 +1,17 @@
+# Same as ../values.yaml, plus: monitoring runs on the control plane, away from the app pods.
+kubeControllerManager: {enabled: false}
+kubeEtcd: {enabled: false}
+kubeScheduler: {enabled: false}
+kubeProxy: {enabled: false}
+prometheus:
+  prometheusSpec: &placement
+    nodeSelector: {node-role.kubernetes.io/control-plane: ""}
+    tolerations: [{key: node-role.kubernetes.io/control-plane, operator: Exists, effect: NoSchedule}]
+alertmanager:
+  alertmanagerSpec: *placement
+prometheusOperator:
+  <<: *placement
+grafana:
+  <<: *placement
+kube-state-metrics:
+  <<: *placement

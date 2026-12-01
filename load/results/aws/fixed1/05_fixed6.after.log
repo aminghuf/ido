@@ -1,0 +1,13 @@
+NAME                            READY   STATUS    RESTARTS      AGE   IP           NODE           NOMINATED NODE   READINESS GATES
+pod/demo-app-568948bf48-d4jpl   1/1     Running   0             80m   10.244.1.3   kind-worker    <none>           <none>
+pod/demo-app-568948bf48-nfcjf   1/1     Running   0             80m   10.244.2.4   kind-worker2   <none>           <none>
+pod/demo-app-568948bf48-pr99h   1/1     Running   0             80m   10.244.1.4   kind-worker    <none>           <none>
+pod/demo-app-568948bf48-q5zvs   1/1     Running   2 (82m ago)   11h   10.244.2.2   kind-worker2   <none>           <none>
+pod/demo-app-568948bf48-rpbkw   1/1     Running   0             80m   10.244.2.3   kind-worker2   <none>           <none>
+pod/demo-app-568948bf48-stjmm   1/1     Running   0             80m   10.244.1.2   kind-worker    <none>           <none>
+LAST SEEN   TYPE     REASON              OBJECT                           MESSAGE
+31m         Normal   Killing             pod/demo-app-568948bf48-b98sz    Stopping container demo-app
+31m         Normal   Killing             pod/demo-app-568948bf48-dnsbv    Stopping container demo-app
+31m         Normal   SuccessfulDelete    replicaset/demo-app-568948bf48   Deleted pod: demo-app-568948bf48-dnsbv
+31m         Normal   SuccessfulDelete    replicaset/demo-app-568948bf48   Deleted pod: demo-app-568948bf48-b98sz
+31m         Normal   ScalingReplicaSet   deployment/demo-app              Scaled down replica set demo-app-568948bf48 from 8 to 6

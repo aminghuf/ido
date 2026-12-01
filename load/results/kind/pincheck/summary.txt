@@ -1,0 +1,30 @@
+unpinned_1 {'n': 900, 'p50': 18.52, 'p95': 30.98, 'p99': 43.31, 'max': 49.44, 'fail': 0, 'drop': 0, 'cpu': 20.28, 'thr': 5.44, 'temp': 66.0, 'load': 2.34}
+pinned_1 {'n': 901, 'p50': 24.65, 'p95': 54.96, 'p99': 383.8, 'max': 771.2, 'fail': 0, 'drop': 0, 'cpu': 25.72, 'thr': 16.64, 'temp': 72.0, 'load': 2.9}
+pinned_2 {'n': 901, 'p50': 24.89, 'p95': 102.52, 'p99': 206.65, 'max': 288.1, 'fail': 0, 'drop': 0, 'cpu': 26.38, 'thr': 23.72, 'temp': 66.0, 'load': 3.1}
+unpinned_2 {'n': 901, 'p50': 18.55, 'p95': 27.41, 'p99': 35.05, 'max': 45.83, 'fail': 0, 'drop': 0, 'cpu': 19.61, 'thr': 3.14, 'temp': 68.0, 'load': 1.7}
+unpinned_3 {'n': 900, 'p50': 18.09, 'p95': 25.14, 'p99': 27.65, 'max': 50.43, 'fail': 0, 'drop': 0, 'cpu': 19.18, 'thr': 0.17, 'temp': 66.0, 'load': 1.53}
+pinned_3 {'n': 901, 'p50': 25.17, 'p95': 226.43, 'p99': 357.42, 'max': 451.11, 'fail': 0, 'drop': 0, 'cpu': 26.75, 'thr': 18.29, 'temp': 66.0, 'load': 1.99}
+pinned_4 {'n': 901, 'p50': 24.65, 'p95': 37.17, 'p99': 50.65, 'max': 83.99, 'fail': 0, 'drop': 0, 'cpu': 25.54, 'thr': 6.6, 'temp': 64.0, 'load': 1.64}
+unpinned_4 {'n': 901, 'p50': 18.72, 'p95': 26.67, 'p99': 34.15, 'max': 71.71, 'fail': 0, 'drop': 0, 'cpu': 19.66, 'thr': 2.31, 'temp': 66.0, 'load': 1.05}
+unpinned_5 {'n': 901, 'p50': 19.0, 'p95': 27.77, 'p99': 37.55, 'max': 47.31, 'fail': 0, 'drop': 0, 'cpu': 20.05, 'thr': 2.64, 'temp': 64.0, 'load': 1.7}
+pinned_5 {'n': 900, 'p50': 24.58, 'p95': 31.07, 'p99': 40.7, 'max': 83.17, 'fail': 0, 'drop': 0, 'cpu': 25.17, 'thr': 1.81, 'temp': 64.0, 'load': 2.16}
+
+ unpinned
+  p50   median 18.55 range 18.09-19.00 mean 18.58 sd 0.33 CV 1.8%
+  p95   median 27.41 range 25.14-30.98 mean 27.60 sd 2.14 CV 7.8%
+  p99   median 35.05 range 27.65-43.31 mean 35.54 sd 5.68 CV 16.0%
+  max   median 49.44 range 45.83-71.71 mean 52.95 sd 10.64 CV 20.1%
+  cpu   median 19.66 range 19.18-20.28 mean 19.76 sd 0.43 CV 2.2%
+  thr   median 2.64 range 0.17-5.44 mean 2.74 sd 1.89 CV 69.0%
+  temp  median 66.00 range 64.00-68.00 mean 66.00 sd 1.41 CV 2.1%
+  load  median 1.70 range 1.05-2.34 mean 1.66 sd 0.46 CV 27.8%
+
+ pinned
+  p50   median 24.65 range 24.58-25.17 mean 24.79 sd 0.25 CV 1.0%
+  p95   median 54.96 range 31.07-226.43 mean 90.43 sd 81.03 CV 89.6%
+  p99   median 206.65 range 40.70-383.80 mean 207.84 sd 162.78 CV 78.3%
+  max   median 288.10 range 83.17-771.20 mean 335.51 sd 288.26 CV 85.9%
+  cpu   median 25.72 range 25.17-26.75 mean 25.91 sd 0.64 CV 2.5%
+  thr   median 16.64 range 1.81-23.72 mean 13.41 sd 8.96 CV 66.8%
+  temp  median 66.00 range 64.00-72.00 mean 66.40 sd 3.29 CV 4.9%
+  load  median 2.16 range 1.64-3.10 mean 2.36 sd 0.62 CV 26.3%

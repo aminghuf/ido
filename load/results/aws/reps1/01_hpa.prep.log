@@ -1,0 +1,11 @@
+== 01_hpa prep Mon Nov 30 20:02:51 UTC 2026
+deployment.apps/demo-app scaled
+deployment "demo-app" successfully rolled out
+scaler offset 0s
+horizontalpodautoscaler.autoscaling/demo-app created
+NAME                                           REFERENCE             TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/demo-app   Deployment/demo-app   cpu: 1%/80%   1         10        1          0s
+
+NAME                            READY   STATUS    RESTARTS       AGE    IP           NODE          NOMINATED NODE   READINESS GATES
+pod/demo-app-568948bf48-2wz8d   1/1     Running   1 (3m5s ago)   4h3m   10.244.1.2   kind-worker   <none>           <none>
+READY 1/1

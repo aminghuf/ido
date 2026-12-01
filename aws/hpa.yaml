@@ -1,0 +1,14 @@
+# CPU target is % of the 250m request: 80% = 200m per pod, about 9-10 rps (8 pods at 75 rps).
+# No "behavior" block: Kubernetes defaults (scale up fast, scale down after 5 min).
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: demo-app
+  namespace: ido
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: demo-app}
+  minReplicas: 1
+  maxReplicas: 10
+  metrics:
+    - type: Resource
+      resource: {name: cpu, target: {type: Utilization, averageUtilization: 80}}

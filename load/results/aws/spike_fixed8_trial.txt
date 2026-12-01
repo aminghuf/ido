@@ -1,0 +1,134 @@
+
+
+  █ THRESHOLDS 
+
+    dropped_iterations
+    ✓ 'count<1' count=0
+
+    http_req_duration
+    ✓ 'p(99)<200' p(99)=94.98ms
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 18724   27.946185/s
+    checks_succeeded...: 100.00% 18724 out of 18724
+    checks_failed......: 0.00%   0 out of 18724
+
+    ✓ status 200
+
+    HTTP
+    http_req_duration..............: avg=25.86ms min=20.97ms med=21.87ms p(90)=30.25ms p(95)=49.24ms p(99)=94.98ms max=235.56ms
+      { expected_response:true }...: avg=25.86ms min=20.97ms med=21.87ms p(90)=30.25ms p(95)=49.24ms p(99)=94.98ms max=235.56ms
+    http_req_failed................: 0.00%  0 out of 18724
+    http_reqs......................: 18724  27.946185/s
+
+    EXECUTION
+    dropped_iterations.............: 0      0/s
+    iteration_duration.............: avg=26.59ms min=21.57ms med=22.65ms p(90)=30.92ms p(95)=49.91ms p(99)=95.59ms max=236.33ms
+    iterations.....................: 18724  27.946185/s
+    vus............................: 0      min=0          max=6  
+    vus_max........................: 800    min=800        max=800
+
+    NETWORK
+    data_received..................: 3.7 MB 5.6 kB/s
+    data_sent......................: 2.0 MB 3.0 kB/s
+
+
+
+
+--- per-phase breakdown (by request start time) ---
+warmup                 n=1183 ok=1183 slo=1183 (100.0%) status={'200': 1183} p50=21.9 p95=22.4 p99=22.9 max=26
+spike                  n=13694 ok=13694 slo=13692 (100.0%) status={'200': 13694} p50=21.8 p95=59.4 p99=106.8 max=236
+cooldown all           n=3607 ok=3607 slo=3607 (100.0%) status={'200': 3607} p50=21.9 p95=22.5 p99=23.0 max=24
+total                  n=18724 ok=18724 slo=18722 (100.0%) status={'200': 18724} p50=21.9 p95=49.2 p99=95.0 max=236
+SLO violations 2 of 18724 [(157.8, 209.832199, '200'), (251.8, 235.562367, '200')] [(157.8, 209.832199, '200'), (251.8, 235.562367, '200')]
+new connections 18724 of 18724
+steady spike 130-300: n 12748 rps 75.0 p50 21.8 p95 58.8 p99 105.7 max 235.6 within200 99.98%
+--- per pod, 150 s window in the hold ---
+rps per pod in hold (150s)
+    4cbgg 200  9.234482
+    6x8lt 200  9.579310
+    czbkt 200  9.344827
+    kl92k 200  9.358620
+    lsxzm 200  9.013793
+    ptkff 200  9.703448
+    qqtq7 200  9.579310
+    txxhg 200  9.179310
+cpu cores per pod
+    4cbgg   0.188776
+    6x8lt   0.213609
+    czbkt   0.202580
+    kl92k   0.189511
+    lsxzm   0.193897
+    ptkff   0.209440
+    qqtq7   0.207125
+    txxhg   0.199318
+throttled fraction
+    4cbgg   0.080876
+    6x8lt   0.093610
+    czbkt   0.079877
+    kl92k   0.069550
+    lsxzm   0.051321
+    ptkff   0.089025
+    qqtq7   0.053992
+    txxhg   0.074493
+slo share per pod
+    4cbgg   1
+    6x8lt   1
+    czbkt   1
+    kl92k   1
+    lsxzm   1
+    ptkff   1
+    qqtq7   1
+    txxhg   1
+server P99 per pod
+    4cbgg   0.076173
+    6x8lt   0.097749
+    czbkt   0.088449
+    kl92k   0.079339
+    lsxzm   0.072843
+    ptkff   0.091569
+    qqtq7   0.068835
+    txxhg   0.074844
+max inflight
+    6x8lt   1
+    lsxzm   1
+    czbkt   1
+    4cbgg   1
+    txxhg   2
+    qqtq7   1
+    ptkff   1
+    kl92k   1
+max mem MiB
+    ptkff  kind-worker2 39.53906
+    kl92k  kind-worker2 39.28515
+    czbkt  kind-worker 39.82031
+    qqtq7  kind-worker2 39.48828
+    6x8lt  kind-worker 39.53906
+    lsxzm  kind-worker 39.48046
+    4cbgg  kind-worker 39.52734
+    txxhg  kind-worker2 39.79296
+restarts
+    4cbgg   0
+    6x8lt   0
+    czbkt   0
+    kl92k   0
+    lsxzm   0
+    ptkff   0
+    qqtq7   0
+    txxhg   0
+min ready
+    4cbgg   1
+    6x8lt   1
+    czbkt   1
+    kl92k   1
+    lsxzm   1
+    ptkff   1
+    qqtq7   1
+    txxhg   1
+whole-run by code
+     200  18800.38

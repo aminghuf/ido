@@ -1,0 +1,9 @@
+# kind cluster on the AWS server. 30080 is published so k6 (separate server) can reach the app.
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+nodes:
+- role: control-plane
+  extraPortMappings:
+  - {containerPort: 30080, hostPort: 30080}
+- role: worker
+- role: worker

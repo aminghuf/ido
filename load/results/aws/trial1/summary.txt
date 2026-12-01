@@ -1,0 +1,40 @@
+== 01_hpa requests 16299 dropped 0
+  warmup        n=592 fail=0 (0.0%) slo=100.0% p50=22 p99=22 {'200': 592}
+  spike         n=13901 fail=2424 (17.4%) slo=58.5% p50=30 p99=2487 {'200': 11477, '503': 2424}
+  late 200-300  n=7470 fail=0 (0.0%) slo=98.9% p50=22 p99=244 {'200': 7470}
+  cooldown      n=1774 fail=0 (0.0%) slo=100.0% p50=22 p99=22 {'200': 1774}
+  total         n=16299 fail=2424 (14.9%) slo=64.6% p50=22 p99=2484 {'200': 13875, '503': 2424}
+  SLO misses 5772 first 121.6 last 212.8
+  10s slo%: 120:6 130:0 140:0 150:0 160:6 170:0 180:0 190:11 200:89 210:100 220:100 230:100 240:100 250:100 260:100 270:100 280:100 290:100 300:100
+  SLO >=99% from second 210
+    t=-5 (spike+-125s) desired=1 ready=1 metric=0
+    t=166 (spike+46s) desired=3 ready=1 metric=200
+    t=168 (spike+48s) desired=3 ready=3 metric=200
+    t=195 (spike+75s) desired=5 ready=3 metric=198
+    t=199 (spike+79s) desired=5 ready=5 metric=198
+    t=210 (spike+90s) desired=8 ready=5 metric=200
+    t=214 (spike+94s) desired=8 ready=8 metric=200
+    t=227 (spike+107s) desired=10 ready=8 metric=156
+    t=229 (spike+109s) desired=10 ready=10 metric=156
+    t=557 (spike+437s) desired=9 ready=9 metric=5
+    t=615 (spike+495s) desired=8 ready=8 metric=5
+    t=632 (spike+512s) desired=2 ready=2 metric=5
+    t=647 (spike+527s) desired=1 ready=1 metric=6
+  pod-seconds 0-671: 4447, peak ready 10
+== 02_keda requests 16299 dropped 0
+  warmup        n=594 fail=0 (0.0%) slo=100.0% p50=22 p99=22 {'200': 594}
+  spike         n=13902 fail=735 (5.3%) slo=88.7% p50=22 p99=2447 {'200': 13167, '503': 735}
+  late 200-300  n=7495 fail=0 (0.0%) slo=99.9% p50=22 p99=97 {'200': 7495}
+  cooldown      n=1771 fail=0 (0.0%) slo=100.0% p50=22 p99=23 {'200': 1771}
+  total         n=16299 fail=735 (4.5%) slo=90.4% p50=22 p99=2442 {'200': 15564, '503': 735}
+  SLO misses 1569 first 121.5 last 273.8
+  10s slo%: 120:6 130:8 140:66 150:96 160:100 170:100 180:100 190:100 200:100 210:100 220:100 230:100 240:100 250:100 260:100 270:99 280:100 290:100 300:100
+  SLO >=99% from second 160
+    t=-5 (spike+-125s) desired=1 ready=1 metric=0
+    t=135 (spike+15s) desired=4 ready=1 metric=57600m
+    t=139 (spike+19s) desired=4 ready=4 metric=57600m
+    t=152 (spike+32s) desired=8 ready=4 metric=19361m
+    t=154 (spike+34s) desired=8 ready=8 metric=19361m
+    t=601 (spike+481s) desired=4 ready=4 metric=663m
+    t=616 (spike+496s) desired=1 ready=1 metric=1250m
+  pod-seconds 0-671: 3890, peak ready 8

@@ -1,0 +1,12 @@
+== 05_hpa prep Mon Nov 30 21:07:11 UTC 2026
+horizontalpodautoscaler.autoscaling "demo-app" deleted from ido namespace
+deployment.apps/demo-app scaled
+deployment "demo-app" successfully rolled out
+scaler offset 6s
+horizontalpodautoscaler.autoscaling/demo-app created
+NAME                                           REFERENCE             TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/demo-app   Deployment/demo-app   cpu: 1%/80%   1         10        1          0s
+
+NAME                            READY   STATUS    RESTARTS   AGE   IP            NODE          NOMINATED NODE   READINESS GATES
+pod/demo-app-568948bf48-fgxqq   1/1     Running   0          11m   10.244.1.16   kind-worker   <none>           <none>
+READY 1/1

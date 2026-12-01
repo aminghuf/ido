@@ -60,6 +60,9 @@ if (!scenarios[SCENARIO]) throw new Error(`unknown SCENARIO "${SCENARIO}" (use s
 
 export const options = {
   scenarios: { [SCENARIO]: scenarios[SCENARIO] },
+  // New connection per request: kube-proxy balances per connection, so reused ones would stay
+  // pinned to the old pods and newly scaled pods would get little traffic.
+  noConnectionReuse: true,
   // Informational: spikes are EXPECTED to break the SLO for a while — we measure
   // how badly and for how long, so the test is never aborted.
   thresholds: {

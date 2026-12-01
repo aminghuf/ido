@@ -1,0 +1,55 @@
+
+
+  █ THRESHOLDS 
+
+    dropped_iterations
+    ✓ 'count<1' count=0
+
+    http_req_duration
+    ✗ 'p(99)<200' p(99)=10s
+
+    http_req_failed
+    ✗ 'rate<0.01' rate=72.37%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 18724  27.946191/s
+    checks_succeeded...: 27.62% 5173 out of 18724
+    checks_failed......: 72.37% 13551 out of 18724
+
+    ✗ status 200
+      ↳  27% — ✓ 5173 / ✗ 13551
+
+    HTTP
+    http_req_duration..............: avg=7.38s    min=15.69ms med=10s     p(90)=10s     p(95)=10s   p(99)=10s  max=10s  
+      { expected_response:true }...: avg=521.87ms min=15.69ms med=19.72ms p(90)=38.34ms p(95)=4.98s p(99)=9.1s max=9.99s
+    http_req_failed................: 72.37% 13551 out of 18724
+    http_reqs......................: 18724  27.946191/s
+
+    EXECUTION
+    dropped_iterations.............: 0      0/s
+    iteration_duration.............: avg=7.38s    min=15.98ms med=10s     p(90)=10s     p(95)=10s   p(99)=10s  max=10s  
+    iterations.....................: 18724  27.946191/s
+    vus............................: 0      min=0              max=750
+    vus_max........................: 800    min=800            max=800
+
+    NETWORK
+    data_received..................: 937 kB 1.4 kB/s
+    data_sent......................: 1.8 MB 2.7 kB/s
+
+
+
+
+--- per-phase breakdown (by request start time) ---
+warmup                 n=1193 ok=1193 slo=1193 (100.0%) status={'200': 1193} p50=19.8 p95=29.5 p99=35.0 max=40
+spike                  n=13690 ok=370 slo=26 (0.2%) status={'200': 370, '0': 13320} p50=10000.2 p95=10000.9 p99=10001.1 max=10002
+cooldown all           n=3602 ok=3601 slo=3439 (95.5%) status={'0': 1, '200': 3601} p50=19.2 p95=34.7 p99=7765.5 max=10000
+total                  n=18724 ok=5173 slo=4665 (24.9%) status={'200': 5173, '0': 13551} p50=10000.0 p95=10000.9 p99=10001.1 max=10002
+first bad (120.82496723436743, 200.032861, '200') last bad (325.7734339383674, 251.566157, '200')
+first fail (127.02384719136742, 10001.152904, '0') last fail (310.0248210803674, 10000.179015, '0')
+last ok before fail gap (127.26278285836743, 9762.217237, '200') first ok after (309.0288907223674, 9996.109373, '200')
+slo violations 14059 of 18724
+warm 1196 new conns 1196
+spike 12628 new conns 12477
+cool 3403 new conns 3403

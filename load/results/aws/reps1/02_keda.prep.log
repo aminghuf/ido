@@ -1,0 +1,12 @@
+== 02_keda prep Mon Nov 30 20:18:56 UTC 2026
+horizontalpodautoscaler.autoscaling "demo-app" deleted from ido namespace
+deployment.apps/demo-app scaled
+deployment "demo-app" successfully rolled out
+scaler offset 0s
+scaledobject.keda.sh/demo-app created
+NAME                                                    REFERENCE             TARGETS      MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/keda-hpa-demo-app   Deployment/demo-app   0/10 (avg)   1         10        1          5s
+
+NAME                            READY   STATUS    RESTARTS   AGE   IP           NODE           NOMINATED NODE   READINESS GATES
+pod/demo-app-568948bf48-m45p6   1/1     Running   0          12m   10.244.2.2   kind-worker2   <none>           <none>
+READY 1/1

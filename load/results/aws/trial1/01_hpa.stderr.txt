@@ -1,0 +1,1 @@
+time="2026-11-30T17:46:08Z" level=error msg="thresholds on metrics 'http_req_duration, http_req_failed' have been crossed"
